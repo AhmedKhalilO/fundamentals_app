@@ -16,8 +16,22 @@ function App() {
 
   const [specialOnly, setSpecialOnly] = useState(false);
 
-  const allFilteredCourses = courses.filter((course)=>{
-    console.log(course);
+  const allFilteredCourses = courses.filter((course) => {
+    if (!course.title.toLowerCase().includes(search.toLowerCase())) {
+      return false;
+    }
+
+    if (typeFilter === "free" && course.price !== 0) {
+      return false;
+    }
+
+    if (typeFilter === "paid" && course.price === 0) {
+      return false;
+    }
+
+    if(specialOnly && !course.isSpecial){
+      return false;
+    }
     return true;
   });
 
@@ -63,7 +77,7 @@ function App() {
               id="search"
               placeholder="Enter Course Title"
               value={search}
-              onChange={(event) => setSearch(event.target.value)}/>
+              onChange={(event) => setSearch(event.target.value)} />
 
             <select
               className="courses-search-select"
