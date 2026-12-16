@@ -40,7 +40,7 @@ const courses = [
     title: "Angular",
     lessons: 70,
     price: 60,
-    isSpecial: true,
+    isSpecial: false,
     challenges: "Yes",
     description:"Angular course description",
   },
@@ -61,6 +61,15 @@ const courses = [
     isSpecial: false,
     challenges: "No",
     description:"Github course description",
+  },
+   {
+    id:8,
+    title: "Linux",
+    lessons: 100,
+    price: 0,
+    isSpecial: true,
+    challenges: "Yes",
+    description:"Linux course description",
   },
 ];
 
