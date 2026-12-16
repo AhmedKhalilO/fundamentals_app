@@ -1,0 +1,50 @@
+.site-header {
+    background-color: #0f172a; /* Bleu très foncé comme dans la vidéo */
+    padding: 20px;
+}
+
+.header-container {
+    max-width: 1140px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.site-header a {
+    color: white;
+    text-decoration: none;
+}
+
+.site-logo {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.site-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.site-nav a {
+    padding: 10px 16px;
+    color: #cbd5e1;
+    border-radius: 8px;
+    transition: background-color 0.2s, color 0.2s;
+    text-decoration: none;
+}
+
+.site-nav a:hover {
+    color: white;
+    background-color: #1e3a5f;
+}
+
+@media (max-width: 600px) {
+    .header-container {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+    }
+}

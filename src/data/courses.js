@@ -1,0 +1,68 @@
+const courses = [
+  {
+    id:1,
+    title: "HTML",
+    lessons: 30,
+    price: 15,
+    isSpecial: true,
+    challenges: "No",
+    description:"HTML course description",
+  },
+  {
+    id:2,
+    title: "CSS",
+    lessons: 40,
+    price: 20,
+    isSpecial: false,
+    challenges: "Yes",
+    description:"CSS course description",
+  },
+  {
+    id:3,
+    title: "JS",
+    lessons: 50,
+    price: 40,
+    isSpecial: true,
+    challenges: "Yes",
+    description:"JS course description",
+  },
+  {
+    id:4,
+    title: "React",
+    lessons: 60,
+    price: 0,
+    isSpecial: true,
+    challenges: "Yes",
+    description:"React course description",
+  },
+  {
+    id:5,
+    title: "Angular",
+    lessons: 70,
+    price: 60,
+    isSpecial: true,
+    challenges: "Yes",
+    description:"Angular course description",
+  },
+  {
+    id:6,
+    title: "Git",
+    lessons: 20,
+    price: 20,
+    isSpecial: true,
+    challenges: "No",
+    description:"Git course description",
+  },
+  {
+    id:7,
+    title: "Github",
+    lessons: 10,
+    price: 10,
+    isSpecial: false,
+    challenges: "No",
+    description:"Github course description",
+  },
+];
+
+
+export default courses;
