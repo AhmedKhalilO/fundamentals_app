@@ -1,11 +1,10 @@
-import './footer.css';
 function Footer() {
     const year = new Date().getFullYear();
     return (
         <footer className="site-footer">
-            <strong>Elzero Web School</strong>
+            <strong> Web School</strong>
             <p>Learn. Practice. Build .</p>
-                <small>0 {year} - All Rights Reserved</small>
+                <small> {year} - All Rights Reserved</small>
         </footer>
 
     );

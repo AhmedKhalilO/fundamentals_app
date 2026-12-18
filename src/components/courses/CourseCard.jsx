@@ -1,4 +1,4 @@
-import "./course-card.css";
+//import "./course-card.css";
 import { useState } from "react";
 
 function CourseCard({ id, title = "unknow", lessons, price = 0, challenges = "false", isSpecial = "false", description = null, children }) {
