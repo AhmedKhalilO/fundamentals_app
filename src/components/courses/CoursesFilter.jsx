@@ -1,4 +1,4 @@
-import "./courses-filter.css";
+//import "./courses-filter.css";
 function CoursesFilter(props) {
     const { search, setSearch, typeFilter, setTypeFilter, specialOnly, setSpecialOnly } = props;
     return (
